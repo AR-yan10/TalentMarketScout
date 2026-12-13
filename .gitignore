@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Keep local credentials and environment overrides out of version control.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="description" content="Research hiring demand, compensation, and talent trends in your target market." />
+    <title>Scout — Talent Market Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/style.css?v=3" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="/" aria-label="Scout home">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span>scout<span class="brand-dot">.</span></span>
+        </a>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#overview"><span class="nav-icon">◫</span> Market overview</a>
+          <a class="nav-item" href="#research"><span class="nav-icon">⌕</span> New research</a>
+        </nav>
+        <div class="sidebar-spacer"></div>
+        <div class="sidebar-note">
+          <div class="note-icon">✳</div>
+          <strong>Know your market.</strong>
+          <p>Turn live job signals into confident hiring decisions.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">TM</div>
+          <div><strong>Talent team</strong><span>Market workspace</span></div>
+          <span class="profile-menu">···</span>
+        </div>
+      </aside>
+
+      <main class="main-content" id="overview">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Workspace</span><span class="crumb-sep">/</span><strong>Market intelligence</strong></div>
+          <div class="topbar-right">
+            <span class="live-status"><span class="status-dot"></span><span id="connection-label">Checking connection</span></span>
+            <button class="icon-button" type="button" aria-label="Help">?</button>
+          </div>
+        </header>
+
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> TALENT MARKET INTELLIGENCE</div>
+            <h1>Find your next<br /><span>market advantage.</span></h1>
+            <p class="hero-description">A clearer view of hiring demand, salary signals, and the talent landscape — built around the roles you need to fill.</p>
+            <a class="hero-link" href="#research">Explore a market <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orb orb-one"></div><div class="orb orb-two"></div>
+            <div class="visual-card visual-card-back"><div class="mini-label">MARKET MOMENTUM</div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="visual-card visual-card-front"><div class="visual-card-top"><span class="visual-dot"></span> Talent signals</div><div class="visual-number"><span>Live</span></div><div class="visual-sub">job market overview <span>↗</span></div><div class="visual-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="floating-tag"><span>✦</span> Better decisions start here</div>
+          </div>
+        </section>
+
+        <section class="research-section" id="research">
+          <div class="section-heading">
+            <div><div class="eyebrow">YOUR NEXT MOVE</div><h2>Explore a talent market</h2></div>
+            <span class="section-caption">A few details. A much clearer picture.</span>
+          </div>
+          <form id="research-form" class="research-card">
+            <div class="form-intro"><div class="form-icon">⌕</div><div><h3>What are you hiring for?</h3><p>Tell us what you’re looking for and we’ll map the market.</p></div></div>
+            <div class="form-fields">
+              <label class="field"><span>ROLE OR SKILL</span><div class="input-wrap"><span class="field-symbol">⌕</span><input id="role" name="role" placeholder="e.g. Product Designer" autocomplete="off" required maxlength="100" /></div></label>
+              <label class="field"><span>LOCATION <em>OPTIONAL</em></span><div class="input-wrap"><span class="field-symbol">⌖</span><input id="location" name="location" placeholder="e.g. New York, NY" autocomplete="off" maxlength="120" /></div></label>
+              <label class="field"><span>SENIORITY <em>OPTIONAL</em></span><div class="select-wrap"><select id="seniority" name="seniority"><option value="">Any level</option><option value="entry-level">Entry level</option><option value="mid-level">Mid level</option><option value="senior">Senior</option><option value="lead">Lead</option></select><span class="select-caret">⌄</span></div></label>
+              <label class="field"><span>WORKPLACE</span><div class="select-wrap"><select id="workplace" name="workplace"><option value="any">Any workplace</option><option value="remote">Remote</option><option value="hybrid">Hybrid</option><option value="onsite">On-site</option></select><span class="select-caret">⌄</span></div></label>
+              <label class="field country-field"><span>MARKET</span><div class="select-wrap"><select id="country" name="country"><option value="us">United States</option><option value="gb">United Kingdom</option><option value="ca">Canada</option><option value="au">Australia</option><option value="de">Germany</option><option value="fr">France</option><option value="in">India</option></select><span class="select-caret">⌄</span></div></label>
+              <label class="field"><span>CURRENCY</span><div class="select-wrap"><select id="currency" name="currency"><option value="USD">USD</option><option value="GBP">GBP</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="EUR">EUR</option><option value="INR">INR</option></select><span class="select-caret">⌄</span></div></label>
+              <button class="primary-button" id="submit-button" type="submit"><span>Build my market brief</span><span aria-hidden="true">→</span></button>
+            </div>
+            <div class="form-foot"><span><span class="secure-mark">✦</span> Generate a focused market brief on demand</span><button type="button" class="text-button" id="demo-button">Preview a sample brief <span aria-hidden="true">↗</span></button></div>
+          </form>
+
+          <div class="clarification-card hidden" id="clarification-card">
+            <div class="clarification-icon">⌖</div><div class="clarification-copy"><span class="eyebrow">ONE QUICK QUESTION</span><h3 id="clarification-question">Which location should we focus on?</h3><p>We’ll keep your research ready while you narrow the search.</p></div>
+            <form id="clarification-form" class="clarification-form"><label class="sr-only" id="clarification-label" for="clarification-location">Your answer</label><input id="clarification-location" placeholder="Enter your answer" required maxlength="120" /><button class="primary-button" type="submit">Continue <span aria-hidden="true">→</span></button></form>
+          </div>
+          <div class="clarification-card hidden" id="search-plan-card">
+            <div class="clarification-icon">✓</div>
+            <div class="clarification-copy">
+              <span class="eyebrow">SEARCH PLAN APPROVAL</span>
+              <h3 id="search-plan-question">Review the search plan before I gather listings</h3>
+            </div>
+            <div class="search-plan-fields">
+              <label class="field"><span>ROLE</span><input id="plan-role" maxlength="100" required /></label>
+              <label class="field"><span>LOCATION</span><input id="plan-location" maxlength="120" required /></label>
+              <label class="field"><span>TITLE VARIANTS</span><input id="plan-title-variants" maxlength="500" required /></label>
+              <label class="field"><span>POSTED WITHIN DAYS</span><input id="plan-date-window" type="number" min="1" max="365" /></label>
+              <label class="field"><span>TARGET POSTINGS</span><input id="plan-target-count" type="number" min="1" max="200" required /></label>
+            </div>
+            <button class="primary-button" id="approve-plan-button" type="button">Approve & search <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="notice hidden" id="notice" role="status" aria-live="polite"></div>
+        </section>
+
+        <section class="dashboard-section hidden" id="dashboard" aria-live="polite">
+          <div class="dashboard-heading"><div><div class="eyebrow">YOUR MARKET BRIEF</div><h2 id="brief-title">Market snapshot</h2><p id="brief-subtitle"></p></div><div class="export-actions"><button class="secondary-button" id="download-md" type="button">↓ <span>Markdown</span></button><button class="secondary-button" id="download-json" type="button">{ } <span>JSON</span></button></div></div>
+          <div class="metrics-grid">
+            <article class="metric-card"><div class="metric-top"><span>OPEN POSTINGS</span><span class="metric-icon purple">⌕</span></div><div class="metric-value" id="metric-postings">—</div><div class="metric-caption">matched opportunities</div></article>
+            <article class="metric-card"><div class="metric-top"><span>COMPANIES HIRING</span><span class="metric-icon mint">◉</span></div><div class="metric-value" id="metric-companies">—</div><div class="metric-caption">unique employers</div></article>
+            <article class="metric-card"><div class="metric-top"><span>MEDIAN SALARY</span><span class="metric-icon peach">$</span></div><div class="metric-value" id="metric-salary">—</div><div class="metric-caption" id="salary-caption">from disclosed salary ranges</div></article>
+            <article class="metric-card"><div class="metric-top"><span>MARKET SIGNAL</span><span class="metric-icon blue">✳</span></div><div class="metric-value signal-value" id="metric-outlook">—</div><div class="metric-caption" id="outlook-reason">based on current postings</div></article>
+          </div>
+          <div class="insights-grid">
+            <article class="content-card summary-card"><div class="card-heading"><div><span class="eyebrow">THE BIG PICTURE</span><h3>Executive summary</h3></div><span class="card-spark">↗</span></div><p id="executive-summary"></p><div class="source-note" id="source-note"></div></article>
+            <article class="content-card signals-card"><div class="card-heading"><div><span class="eyebrow">WHAT STANDS OUT</span><h3>Market insights</h3></div><span class="insight-count" id="insight-count">0 signals</span></div><div id="insights-list" class="insights-list"></div></article>
+          </div>
+          <article class="content-card recommendations-card"><div class="card-heading"><div><span class="eyebrow">PUT IT INTO ACTION</span><h3>Recommendations</h3></div></div><div id="recommendations-list" class="recommendations-list"></div></article>
+          <article class="content-card roles-card"><div class="card-heading"><div><span class="eyebrow">FROM THE LIVE SEARCH</span><h3>Matching roles</h3></div><span class="insight-count" id="roles-count">0 listings</span></div><div id="roles-list" class="roles-list"></div></article>
+          <article class="content-card run-notes-card"><div class="card-heading"><div><span class="eyebrow">TRANSPARENT BY DESIGN</span><h3>Run notes & assumptions</h3></div></div><ul id="run-notes-list" class="run-notes-list"></ul></article>
+          <div class="disclaimer" id="coverage-note">Market insights reflect the job postings available at the time of research. Salary figures are shown only when disclosed in source listings.</div>
+        </section>
+
+        <footer class="footer"><span>© 2026 Scout Market Intelligence</span><span>Research with clarity <span class="footer-star">✳</span></span></footer>
+      </main>
+    </div>
+    <script src="/assets/script.js?v=5" defer></script>
+  </body>
+</html>

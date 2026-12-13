@@ -1,0 +1,138 @@
+{
+    "clarification_questions":  [
+                                    "What kind of engineer do you mean (software, civil, mechanical, or another specialty)?",
+                                    "Which city, region, or remote market should we focus on?"
+                                ],
+    "brief":  {
+                  "executive_summary":  "We found 50 unique software engineer postings in Seattle from Adzuna. 0 postings (0%) disclosed comparable annual pay; market evidence is limited to the returned listings and date range.",
+                  "insights":  [
+                                   {
+                                       "title":  "Demand and volume",
+                                       "description":  "50 unique postings were analyzed; 50 dated postings were published in the last 30 days.",
+                                       "confidence":  "High",
+                                       "evidence_count":  50
+                                   },
+                                   {
+                                       "title":  "Employer concentration",
+                                       "description":  "Top employers by unique matching postings: Google (12), Amazon (6), Meta (3), Aston Carter (2), EY (2).",
+                                       "confidence":  "High",
+                                       "evidence_count":  50
+                                   },
+                                   {
+                                       "title":  "Compensation disclosure",
+                                       "description":  "0 of 50 postings (0%) disclosed comparable annual salary information in USD.",
+                                       "confidence":  "Low",
+                                       "evidence_count":  0
+                                   },
+                                   {
+                                       "title":  "Requested skills",
+                                       "description":  "AWS (3/50), Machine Learning (3/50), Go (2/50), C# (1/50), Communication (1/50)",
+                                       "confidence":  "Low",
+                                       "evidence_count":  3
+                                   }
+                               ],
+                  "recommendations":  [
+                                          "Suggested title: software engineer.",
+                                          "Suggested salary band: No comparable annual salary band was available in 50 postings.",
+                                          "Lead with these observed skills: AWS, Machine Learning, Go, C#, Communication"
+                                      ],
+                  "hiring_outlook":  "Competitive",
+                  "hiring_outlook_reason":  "50 matching postings indicate a substantial active market; employer competition is not directly measured.",
+                  "run_notes":  [
+                                    "Source: Adzuna; 50 unique postings analyzed.",
+                                    "Search retried 0 time(s); target was 50 postings.",
+                                    "Questions asked: 2; answers recorded: 2.",
+                                    "Annual salary statistics exclude missing, non-annual, or mismatched-currency salary data.",
+                                    "Skills use a fixed normalized vocabulary and count at most once per posting.",
+                                    "Confidence thresholds: High requires at least 30 postings and 20 supporting records; Medium requires at least 10 postings and 5 supporting records; otherwise Low.",
+                                    "Question: What kind of engineer do you mean (software, civil, mechanical, or another specialty)?",
+                                    "Question: Which city, region, or remote market should we focus on?",
+                                    "Answer (role): software engineer",
+                                    "Answer (location): Seattle"
+                                ]
+              },
+    "generated_at_utc":  "2026-12-12T16:31:03.7668166Z",
+    "answers":  [
+                    "software engineer",
+                    "Seattle"
+                ],
+    "metrics":  {
+                    "posting_count":  50,
+                    "company_count":  25,
+                    "top_employers":  [
+                                          [
+                                              "Google",
+                                              12
+                                          ],
+                                          [
+                                              "Amazon",
+                                              6
+                                          ],
+                                          [
+                                              "Meta",
+                                              3
+                                          ],
+                                          [
+                                              "Aston Carter",
+                                              2
+                                          ],
+                                          [
+                                              "EY",
+                                              2
+                                          ]
+                                      ],
+                    "salary_count":  0,
+                    "salary_disclosure_share":  0.0,
+                    "median_salary":  null,
+                    "salary_middle_50":  {
+                                             "lower":  null,
+                                             "upper":  null
+                                         },
+                    "salary_currency":  "USD",
+                    "currency":  "USD",
+                    "salary_period":  "annual",
+                    "top_skills":  [
+                                       [
+                                           "AWS",
+                                           3
+                                       ],
+                                       [
+                                           "Machine Learning",
+                                           3
+                                       ],
+                                       [
+                                           "Go",
+                                           2
+                                       ],
+                                       [
+                                           "C#",
+                                           1
+                                       ],
+                                       [
+                                           "Communication",
+                                           1
+                                       ],
+                                       [
+                                           "Java",
+                                           1
+                                       ]
+                                   ],
+                    "dated_posting_count":  50,
+                    "postings_created_last_30_days":  50,
+                    "latest_posting_date":  "2026-12-12",
+                    "source":  "Adzuna",
+                    "source_url":  "https://www.adzuna.com/",
+                    "coverage_note":  "Salary statistics include only postings explicitly marked annual and in the selected currency; postings without an explicit period are excluded.",
+                    "retried":  0,
+                    "date_range_days":  60,
+                    "target_count":  50,
+                    "seniority":  "",
+                    "workplace":  "any"
+                },
+    "run_type":  "clarified-request",
+    "initial_request":  {
+                            "country":  "us",
+                            "workplace":  "any",
+                            "role":  "engineer"
+                        }
+}
