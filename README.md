@@ -2,7 +2,8 @@
 
 Scout turns a hiring request into a concise market brief using current job listings. It summarizes posting volume, recent activity, employer counts, common skills, and salary signals when listings disclose comparable pay. You can review or edit the proposed search before Scout fetches results, and answer a clarification question when a request is too broad.
 
-![Uploading image.png…]()
+
+![Market brief](screenshots/market-brief.pn)
 
 
 ## What it does
